@@ -9,6 +9,7 @@ Atualmente, trabalho com projetos que integram dados agrícolas, industriais e a
 Tenho especial interesse na aplicação de métodos matemáticos e computacionais para resolver problemas complexos do setor agrícola.
 
 ⸻
+
 Sobre mim
 
 * Atuação em projetos de Data Science e Inteligência Agrícola.
@@ -18,13 +19,15 @@ Sobre mim
 * Interesse análise de dados e aprendizado de máquina aplicados à agricultura.
 
 ⸻
+
 Formação Acadêmica
 
 * Pós-graduação em Inteligência Artificial e Machine Learning — PUC Minas
 * Análise e Desenvolvimento de Sistemas — FATEC
 * Matemática — UNOESTE
 
-⸻
+⸻ 
+Minhas redes
 
 * LinkedIn: https://www.linkedin.com/in/laisla-francisco-a090b6197
 * ResearchGate: https://www.researchgate.net/profile/Laisla-Francisco

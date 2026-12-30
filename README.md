@@ -9,31 +9,15 @@ Atualmente, trabalho com projetos que integram dados agrícolas, industriais e a
 Tenho especial interesse na aplicação de métodos matemáticos e computacionais para resolver problemas complexos do setor agrícola.
 
 ⸻
-
 Sobre mim
 
 * Atuação em projetos de Data Science e Inteligência Agrícola.
-* Experiência com desenvolvimento de modelos preditivos e simulações probabilísticas.
+* Experiência com desenvolvimento de modelos de análise, modelos preditivos e simulações probabilísticas.
 * Participação em iniciativas de governança, engenharia e arquitetura de dados.
-* Desenvolvimento de soluções analíticas em ambientes de Big Data e Cloud.
+* Desenvolvimento de soluções analíticas em ambientes Google Cloud Platform, SAP Datasphere, ArcGIS enterprise.
 * Interesse análise de dados e aprendizado de máquina aplicados à agricultura.
 
-Tech Stack
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,sql" />
-  <img src="https://img.shields.io/badge/BigQuery%20ML-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white" />
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-  <img src="https://skillicons.dev/icons?i=gcp,docker,git,github" />
-  <img src="https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cloud%20Run-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
-  <img src="https://img.shields.io/badge/SAP%20HANA-0FA4D4?style=for-the-badge&logo=sap&logoColor=white" />
-</p>
-
 ⸻
-
 Formação Acadêmica
 
 * Pós-graduação em Inteligência Artificial e Machine Learning — PUC Minas
@@ -41,17 +25,6 @@ Formação Acadêmica
 * Matemática — UNOESTE
 
 ⸻
-
-GitHub Stats
-
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mirelelaisla-7656&show_icons=true&theme=default&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mirelelaisla-7656&layout=compact&theme=default&hide_border=true" />
-</p>
-
-⸻
-
-Vamos nos conectar
 
 * LinkedIn: https://www.linkedin.com/in/laisla-francisco-a090b6197
 * ResearchGate: https://www.researchgate.net/profile/Laisla-Francisco

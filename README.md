@@ -27,8 +27,9 @@ Formação Acadêmica
 * Matemática — UNOESTE
 
 ⸻ 
+
 Minhas redes
 
 * LinkedIn: https://www.linkedin.com/in/laisla-francisco-a090b6197
 * ResearchGate: https://www.researchgate.net/profile/Laisla-Francisco
-* E-mail: mirelelaisla@gmail.com
+
